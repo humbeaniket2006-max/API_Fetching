@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    
+  </head>
+  <style>
+    .carousel .carousel-indicators button{
+    width:10px;
+    height: 10px;
+    border-radius: 100%;
+    }
+  </style>
+  <body>
+
+    <div class="container">
+      <h1 class="text-center mt-5"> API Data</h1>
+
+        <div class="row" id="filtering">
+          <div class="col m-3"> <input
+          type="text"
+          id="searchKey"
+          class="form-control"
+          placeholder="Search Anythin..." />
+          </div>
+          <div class="col m-3"><select name="filter" id="sortKey"  >
+            <option value="" selected disabled> Sort By </option>
+            <option value="desc"> follower count(Descending) </option>
+            <option value="asc"> follower count(Ascending) </option>
+          </select>  </div>
+          <div class="col">
+            <button id="applyFilter" class="btn btn-primary">Apply Filters</button>
+          </div>
+        </div>
+        <div class="row" id="displayTable"></div>
+        </div>
+    </div>
+
+    
+    <script src="main.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
